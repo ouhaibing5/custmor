@@ -1,0 +1,323 @@
+{
+  "version": "1.0.0",
+  "children": [
+    {
+      "type": "frame",
+      "id": "phone-screen",
+      "name": "手机屏幕容器",
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F5F5",
+      "placeholder": false,
+      "layout": {
+        "mode": "vertical",
+        "spacing": 32,
+        "padding": 32,
+        "justify": "start",
+        "align": "center"
+      },
+      "children": [
+        {
+          "type": "frame",
+          "id": "header-section",
+          "name": "标题区域",
+          "width": "fill_container",
+          "height": "fit_content",
+          "layout": {
+            "mode": "vertical",
+            "spacing": 8,
+            "justify": "start",
+            "align": "center"
+          },
+          "children": [
+            {
+              "type": "text",
+              "id": "welcome-title",
+              "name": "欢迎标题",
+              "content": "欢迎登录",
+              "fill": "#333333",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "textAlign": "center",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "text",
+              "id": "welcome-subtitle",
+              "name": "欢迎副标题",
+              "content": "请选择登录方式",
+              "fill": "#666666",
+              "fontSize": 16,
+              "fontWeight": "normal",
+              "textAlign": "center",
+              "textGrowth": "auto"
+            }
+          ]
+        },
+        {
+          "type": "ref",
+          "id": "wechat-button-instance",
+          "name": "微信登录按钮",
+          "ref": "wechat-button-component",
+          "width": "fill_container",
+          "height": 56
+        },
+        {
+          "type": "frame",
+          "id": "divider-section",
+          "name": "分隔线区域",
+          "width": "fill_container",
+          "height": "fit_content",
+          "layout": {
+            "mode": "horizontal",
+            "spacing": 16,
+            "justify": "center",
+            "align": "center"
+          },
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "divider-line-left",
+              "name": "左侧分隔线",
+              "width": 100,
+              "height": 1,
+              "fill": "#E5E5E5"
+            },
+            {
+              "type": "text",
+              "id": "divider-text",
+              "name": "分隔文字",
+              "content": "或",
+              "fill": "#999999",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "textGrowth": "auto"
+            },
+            {
+              "type": "rectangle",
+              "id": "divider-line-right",
+              "name": "右侧分隔线",
+              "width": 100,
+              "height": 1,
+              "fill": "#E5E5E5"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "phone-login-section",
+          "name": "手机号登录区域",
+          "width": "fill_container",
+          "height": "fit_content",
+          "layout": {
+            "mode": "vertical",
+            "spacing": 16,
+            "justify": "start",
+            "align": "start"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "phone-input-container",
+              "name": "手机号输入框容器",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "cornerRadius": 28,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#E5E5E5"
+              },
+              "layout": {
+                "mode": "horizontal",
+                "spacing": 12,
+                "justify": "start",
+                "align": "center",
+                "padding": [0, 20, 0, 20]
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "phone-prefix",
+                  "name": "手机号前缀",
+                  "content": "+86",
+                  "fill": "#333333",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "textGrowth": "auto"
+                },
+                {
+                  "type": "text",
+                  "id": "phone-input-placeholder",
+                  "name": "手机号输入提示",
+                  "content": "请输入手机号",
+                  "fill": "#999999",
+                  "fontSize": 16,
+                  "fontWeight": "normal",
+                  "textGrowth": "auto"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "phone-login-button",
+              "name": "手机号登录按钮",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#333333",
+              "cornerRadius": 28,
+              "layout": {
+                "mode": "horizontal",
+                "spacing": 0,
+                "justify": "center",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "phone-login-button-text",
+                  "name": "手机号登录按钮文字",
+                  "content": "获取验证码",
+                  "fill": "#FFFFFF",
+                  "fontSize": 18,
+                  "fontWeight": "600",
+                  "textAlign": "center",
+                  "textGrowth": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "footer-section",
+          "name": "底部信息区域",
+          "width": "fill_container",
+          "height": "fit_content",
+          "layout": {
+            "mode": "vertical",
+            "spacing": 8,
+            "justify": "center",
+            "align": "center"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "agreement-links",
+              "name": "协议链接",
+              "width": "fit_content",
+              "height": "fit_content",
+              "layout": {
+                "mode": "horizontal",
+                "spacing": 4,
+                "justify": "center",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "agreement-text",
+                  "name": "协议文字",
+                  "content": "登录即表示同意",
+                  "fill": "#999999",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "textGrowth": "auto"
+                },
+                {
+                  "type": "text",
+                  "id": "user-agreement-link",
+                  "name": "用户协议链接",
+                  "content": "《用户协议》",
+                  "fill": "#07C160",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "textGrowth": "auto"
+                },
+                {
+                  "type": "text",
+                  "id": "and-text",
+                  "name": "和",
+                  "content": "和",
+                  "fill": "#999999",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "textGrowth": "auto"
+                },
+                {
+                  "type": "text",
+                  "id": "privacy-link",
+                  "name": "隐私政策链接",
+                  "content": "《隐私政策》",
+                  "fill": "#07C160",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "textGrowth": "auto"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "wechat-button-component",
+      "name": "微信登录按钮组件",
+      "x": 400,
+      "y": 0,
+      "width": 311,
+      "height": 56,
+      "reusable": true,
+      "fill": "#07C160",
+      "cornerRadius": 28,
+      "layout": {
+        "mode": "horizontal",
+        "spacing": 12,
+        "justify": "center",
+        "align": "center",
+        "padding": 0
+      },
+      "effect": [
+        {
+          "type": "shadow",
+          "enabled": true,
+          "shadowType": "outer",
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "spread": 0,
+          "blur": 12,
+          "color": "#07C16040",
+          "blendMode": "normal"
+        }
+      ],
+      "children": [
+        {
+          "type": "text",
+          "id": "wechat-icon-text",
+          "name": "微信图标",
+          "content": "微信",
+          "fill": "#FFFFFF",
+          "fontSize": 20,
+          "fontWeight": "600",
+          "textGrowth": "auto"
+        },
+        {
+          "type": "text",
+          "id": "wechat-button-text",
+          "name": "按钮文字",
+          "content": "一键登录",
+          "fill": "#FFFFFF",
+          "fontSize": 18,
+          "fontWeight": "600",
+          "textGrowth": "auto"
+        }
+      ]
+    }
+  ]
+}
